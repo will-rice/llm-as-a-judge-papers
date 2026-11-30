@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 990 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 992 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                     | Source      |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-11-25T22:07:56+00:00 | arxiv:2611.35264v1 | [Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages](papers/arxiv-2611-35264v1--a2ebb49ba6f1.md)                                                       | arxiv       |
+| 2026-11-25T20:20:23+00:00 | arxiv:2611.35187v1 | [Judge AI: A Case-Study of Large Language Models as Judges](https://arxiv.org/abs/2611.35187v1)                                                                                           | arxiv       |
 | 2026-11-25T16:05:46+00:00 | arxiv:2611.34617v1 | [Evaluating More with Less: Black-Box Test Selection for AI Agents](papers/arxiv-2611-34617v1--2fca85813c9e.md)                                                                           | arxiv       |
 | 2026-11-24T18:05:47+00:00 | arxiv:2611.33065v1 | [Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](papers/arxiv-2611-33065v1--c7ea97c6a764.md)                                              | arxiv       |
 | 2026-11-24T17:32:40+00:00 | arxiv:2611.33012v1 | [Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study](papers/arxiv-2611-33012v1--fd4227956bd4.md)                                                                       | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 990 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-11-10T05:34:47+00:00 | arxiv:2611.14581v1 | [When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench](papers/arxiv-2611-14581v1--40ef4a5e1789.md)           | arxiv       |
 | 2026-11-08T00:12:15+00:00 | arxiv:2611.11030v1 | [Building and Auditing Chemical Datasets with LLMs: A General LLM-as-a-Judge Framework Applied to Homogeneous Catalytic PET Depolymerisation](papers/arxiv-2611-11030v1--f1b1ab510eca.md) | arxiv       |
 | 2026-11-06T10:43:03+00:00 | arxiv:2611.09291v1 | [AutoRefine: Auto-Calibrating Code Judges from Workflow Outcomes](papers/arxiv-2611-09291v1--4851c7614d88.md)                                                                             | arxiv       |
-| 2026-11-06T09:39:50+00:00 | arxiv:2611.09222v1 | [Khmer PFGen-Bench: Building a Judge-Free Benchmark for Open-Ended Generation in a Low-Resource Language](papers/arxiv-2611-09222v1--02241845581f.md)                                     | arxiv       |
-| 2026-11-06T09:22:29+00:00 | arxiv:2611.09203v2 | [Copies Are Not Confirmations: How News Duplication Fools LLM Judges and Continual Learners](papers/arxiv-2611-09203v2--e0feaba29a90.md)                                                  | arxiv       |
 
 <!-- papers-index:end -->
 
