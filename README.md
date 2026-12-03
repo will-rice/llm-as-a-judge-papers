@@ -9,10 +9,15 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 997 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1002 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                          | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-01T07:32:34+00:00 | arxiv:2612.01182v1 | [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](papers/arxiv-2612-01182v1--d8a7409d821a.md)                                                                       | arxiv       |
+| 2026-12-01T00:15:27+00:00 | arxiv:2612.00597v1 | [One Construct, Many Names: Synonyms Yield Divergent LLM Judgements](papers/arxiv-2612-00597v1--bb1195924776.md)                                                                               | arxiv       |
+| 2026-12-01T00:00:00+00:00 | arxiv:2612.02431   | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](papers/arxiv-2612-02431--f656d180b360.md)                                                                              | huggingface |
+| 2026-11-30T20:47:46+00:00 | arxiv:2612.00337v1 | [SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs](papers/arxiv-2612-00337v1--818b206da1b8.md)                                                         | arxiv       |
+| 2026-11-30T09:02:07+00:00 | arxiv:2611.40719v1 | [When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?](papers/arxiv-2611-40719v1--cf707f398db3.md)                                                                          | arxiv       |
 | 2026-11-27T21:04:08+00:00 | arxiv:2611.38282v1 | [LLM Judges Can Encode More About Summary Quality Than Their Scores Report](papers/arxiv-2611-38282v1--2f200daa3423.md)                                                                        | arxiv       |
 | 2026-11-27T17:52:26+00:00 | arxiv:2611.37828v1 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](papers/arxiv-2611-37828v1--f923e3a89f54.md)                                                                                     | arxiv       |
 | 2026-11-27T11:28:59+00:00 | arxiv:2611.37292v1 | [Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries](papers/arxiv-2611-37292v1--ed35016bcfbc.md)                                                                    | arxiv       |
@@ -38,11 +43,6 @@ The 30 most recent of 997 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-11-17T15:39:40+00:00 | arxiv:2611.22949v1 | [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](papers/arxiv-2611-22949v1--46a7a10d6c4d.md)                                                  | arxiv       |
 | 2026-11-16T12:01:19+00:00 | arxiv:2611.20955v1 | [Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning](papers/arxiv-2611-20955v1--69729befc44e.md)                                                               | arxiv       |
 | 2026-11-16T10:00:57+00:00 | arxiv:2611.20818v1 | [Tight PAC-Bayes Generalisation Guarantees for Large Language Model Judges](papers/arxiv-2611-20818v1--7cc2c0217d92.md)                                                                        | arxiv       |
-| 2026-11-15T17:45:49+00:00 | arxiv:2611.20156v1 | [Risk-certified prompt optimization for LLM-as-a-judge guardrails](papers/arxiv-2611-20156v1--82df10ed72ae.md)                                                                                 | arxiv       |
-| 2026-11-15T17:16:09+00:00 | arxiv:2611.20140v2 | [Can AI Judge You? An Empirical Audit of Deployment Readiness in LLM-assisted Hiring Systems](papers/arxiv-2611-20140v2--f2dc4379ba85.md)                                                      | arxiv       |
-| 2026-11-14T17:44:04+00:00 | arxiv:2611.19525v1 | [Objectify, Don't Delete: Complaint-Derived Evaluation of Ambient Clinical Notes](papers/arxiv-2611-19525v1--c7b0a7d1ecd1.md)                                                                  | arxiv       |
-| 2026-11-14T06:41:22+00:00 | arxiv:2611.19199v1 | [What Moves a LoCoMo Score? Memory Context, Answer Prompts and Judges](papers/arxiv-2611-19199v1--5adec10ea2c8.md)                                                                             | arxiv       |
-| 2026-11-13T11:50:28+00:00 | arxiv:2611.18067v1 | [Agent-as-a-Judge](papers/arxiv-2611-18067v1--87f52009c8a2.md)                                                                                                                                 | arxiv       |
 
 <!-- papers-index:end -->
 
