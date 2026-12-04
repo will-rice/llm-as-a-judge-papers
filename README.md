@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1002 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1004 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                          | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-02T18:47:52+00:00 | arxiv:2612.04322v1 | [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA](papers/arxiv-2612-04322v1--aed16db0985e.md)                                | arxiv       |
+| 2026-12-02T16:34:18+00:00 | arxiv:2612.04124v1 | [AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges](papers/arxiv-2612-04124v1--8a7ec24ef15a.md)                                                                           | arxiv       |
 | 2026-12-01T07:32:34+00:00 | arxiv:2612.01182v1 | [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](papers/arxiv-2612-01182v1--d8a7409d821a.md)                                                                       | arxiv       |
 | 2026-12-01T00:15:27+00:00 | arxiv:2612.00597v1 | [One Construct, Many Names: Synonyms Yield Divergent LLM Judgements](papers/arxiv-2612-00597v1--bb1195924776.md)                                                                               | arxiv       |
 | 2026-12-01T00:00:00+00:00 | arxiv:2612.02431   | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](papers/arxiv-2612-02431--f656d180b360.md)                                                                              | huggingface |
@@ -41,8 +43,6 @@ The 30 most recent of 1002 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-18T21:13:28+00:00 | arxiv:2611.25191v1 | [Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge](papers/arxiv-2611-25191v1--7c2bde1705f3.md)                                                                     | arxiv       |
 | 2026-11-18T18:09:16+00:00 | arxiv:2611.24849v1 | [Can Programs Replace LLM Judges? Executable Program Judges for Scalable and Efficient Relevance Labeling](papers/arxiv-2611-24849v1--cb71acba18ac.md)                                         | arxiv       |
 | 2026-11-17T15:39:40+00:00 | arxiv:2611.22949v1 | [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](papers/arxiv-2611-22949v1--46a7a10d6c4d.md)                                                  | arxiv       |
-| 2026-11-16T12:01:19+00:00 | arxiv:2611.20955v1 | [Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning](papers/arxiv-2611-20955v1--69729befc44e.md)                                                               | arxiv       |
-| 2026-11-16T10:00:57+00:00 | arxiv:2611.20818v1 | [Tight PAC-Bayes Generalisation Guarantees for Large Language Model Judges](papers/arxiv-2611-20818v1--7cc2c0217d92.md)                                                                        | arxiv       |
 
 <!-- papers-index:end -->
 
