@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1005 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1006 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                          | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-03T15:45:20+00:00 | arxiv:2612.06384v1 | [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](papers/arxiv-2612-06384v1--efb685be81e6.md)                                                   | arxiv       |
 | 2026-12-03T13:35:07+00:00 | arxiv:2612.05682v1 | [Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks](papers/arxiv-2612-05682v1--cd8559a55808.md)                                                  | arxiv       |
 | 2026-12-02T18:47:52+00:00 | arxiv:2612.04322v1 | [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA](papers/arxiv-2612-04322v1--aed16db0985e.md)                                | arxiv       |
 | 2026-12-02T16:34:18+00:00 | arxiv:2612.04124v1 | [AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges](papers/arxiv-2612-04124v1--8a7ec24ef15a.md)                                                                           | arxiv       |
@@ -42,7 +43,6 @@ The 30 most recent of 1005 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-19T13:15:13+00:00 | arxiv:2611.26073v1 | [AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators](papers/arxiv-2611-26073v1--01455e76a822.md)                                                               | arxiv       |
 | 2026-11-19T06:31:51+00:00 | arxiv:2611.25588v1 | [Rubric Semantics or Numerical Priors? Auditing Scale-Direction Bias in LLM Judges](papers/arxiv-2611-25588v1--fd85c788f05b.md)                                                                | arxiv       |
 | 2026-11-18T21:13:28+00:00 | arxiv:2611.25191v1 | [Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge](papers/arxiv-2611-25191v1--7c2bde1705f3.md)                                                                     | arxiv       |
-| 2026-11-18T18:09:16+00:00 | arxiv:2611.24849v1 | [Can Programs Replace LLM Judges? Executable Program Judges for Scalable and Efficient Relevance Labeling](papers/arxiv-2611-24849v1--cb71acba18ac.md)                                         | arxiv       |
 
 <!-- papers-index:end -->
 
