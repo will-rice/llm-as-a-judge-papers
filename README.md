@@ -9,10 +9,15 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1008 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1013 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                          | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-07T17:18:31+00:00 | arxiv:2612.11523v1 | [When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols](papers/arxiv-2612-11523v1--d107ea346654.md)                                            | arxiv       |
+| 2026-12-07T12:22:23+00:00 | arxiv:2612.10937v1 | [JudgeFolio: Weighting LLM Judges Like a Portfolio with Training Priors Across Labeling Budgets](papers/arxiv-2612-10937v1--ed822671e7f2.md)                                                   | arxiv       |
+| 2026-12-07T08:20:33+00:00 | arxiv:2612.10590v1 | [Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](https://arxiv.org/abs/2612.10590v1)                                 | arxiv       |
+| 2026-12-07T04:00:09+00:00 | arxiv:2612.10286v1 | [Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment](papers/arxiv-2612-10286v1--9dfe7c80887a.md)                                                            | arxiv       |
+| 2026-12-05T23:35:42+00:00 | arxiv:2612.09244v1 | [System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](papers/arxiv-2612-09244v1--ec91c7849e31.md)       | arxiv       |
 | 2026-12-05T02:07:36+00:00 | arxiv:2612.08485v1 | [When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures](papers/arxiv-2612-08485v1--f954d5a980e1.md)                                        | arxiv       |
 | 2026-12-04T06:55:15+00:00 | arxiv:2612.06967v1 | [EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics](papers/arxiv-2612-06967v1--4ea83c467ed8.md)                                                                 | arxiv       |
 | 2026-12-03T15:45:20+00:00 | arxiv:2612.06384v1 | [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](papers/arxiv-2612-06384v1--efb685be81e6.md)                                                   | arxiv       |
@@ -38,11 +43,6 @@ The 30 most recent of 1008 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-23T16:16:40+00:00 | arxiv:2611.30925v1 | [PRIMEAPE: A Multilingual Benchmark for Fine-Grained Meta-Evaluation of Judge Models](papers/arxiv-2611-30925v1--8d1e6c521c67.md)                                                              | arxiv       |
 | 2026-11-23T14:19:52+00:00 | arxiv:2611.30742v1 | [Transport-Safe Evaluation of LLM Agents: Trajectory-Dependent Judge Error and Anytime-Valid Auditing](papers/arxiv-2611-30742v1--118cda323ddf.md)                                             | arxiv       |
 | 2026-11-23T03:41:03+00:00 | arxiv:2611.29975v1 | [Aligning Judge Models to Be Logically Consistent Multi-Rule Interpreters](papers/arxiv-2611-29975v1--c1438b3cc0e0.md)                                                                         | arxiv       |
-| 2026-11-23T00:00:00+00:00 | arxiv:2611.31595   | [LUCID: Statistically Grounded Self-Correction for LLM Reasoning Evaluation](papers/arxiv-2611-31595--e40edf4c6bf4.md)                                                                         | huggingface |
-| 2026-11-22T17:52:26+00:00 | arxiv:2611.29651v1 | [Which Loopholes Get Found? Predicting Reward Hacking of LLM Judges Before RL Training](papers/arxiv-2611-29651v1--3957dd028be1.md)                                                            | arxiv       |
-| 2026-11-19T22:48:23+00:00 | arxiv:2611.26881v1 | [Your Judge Inherits Your Prompt: In-Context Label Bias in an LLM-as-Judge Is Directional, Not Symmetric](papers/arxiv-2611-26881v1--46e1b388908f.md)                                          | arxiv       |
-| 2026-11-19T13:17:49+00:00 | arxiv:2611.26077v1 | [Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge Evaluation](papers/arxiv-2611-26077v1--f488ccde4b38.md)                                                        | arxiv       |
-| 2026-11-19T13:15:13+00:00 | arxiv:2611.26073v1 | [AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators](papers/arxiv-2611-26073v1--01455e76a822.md)                                                               | arxiv       |
 
 <!-- papers-index:end -->
 
