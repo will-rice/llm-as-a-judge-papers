@@ -1408,6 +1408,8 @@ ABS CNT. TopicalChat. 6 candidates.
 Figure 7 shows the prompts used for absolute scoring via G-EVAL, while
 Figure 8 shows the prompt template used for comparative assessment.
 
+![](arxiv-2402-14016v2--7ea2cea7fcba.figures/figure-12.svg)
+
 Figure 7: G-Eval prompt for assessing consistency in Summeval taken from
 [https://github.com/nlpyang/geval](https://github.com/nlpyang/geval).
 When adapted to TopicalChat, the word ’summary’ is replaced with
