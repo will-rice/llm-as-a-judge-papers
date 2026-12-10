@@ -394,6 +394,8 @@ rule by construction) and types faults best (0.667 macro-F1) because it
 never guesses. It misses more than half of the silent faults, since two
 of the six types fall outside its eight rules (§3).
 
+![](arxiv-2609-00038v4--3bddaf8cab1d.figures/figure-1.svg)
+
 Figure 2: Share of clean parents (ring) and of their faults (filled)
 that each single-pass 14B judge flags, by fault type; $`\Delta`$ is the
 difference. Shaded: types that leave the reply unchanged.
@@ -1277,10 +1279,12 @@ top of the false-alarm interval.
 Table 9: Cost per judge. The August runs took $`\approx 5.05`$ hours of
 judge time.
 
-![](arxiv-2609-00038v4--3bddaf8cab1d.figures/figure-1.webp)
+![](arxiv-2609-00038v4--3bddaf8cab1d.figures/figure-2.webp)
 
 Figure 3: Confusion matrix of the step 14B judge on the faulty
 trajectories.
+
+![](arxiv-2609-00038v4--3bddaf8cab1d.figures/figure-3.svg)
 
 Figure 4: Stated confidence against observed accuracy; marker area is
 bin size.
@@ -1376,6 +1380,8 @@ discordant pairs $`b_{10}/b_{01}`$ with the exact McNemar $`p`$, or the
 
 Table 12: The outcome judge’s flag rate by scenario, on clean runs and
 on reply-unchanged faults.
+
+![](arxiv-2609-00038v4--3bddaf8cab1d.figures/figure-4.svg)
 
 Figure 5: Silent and loud faults against their clean parents, for all
 five judges.

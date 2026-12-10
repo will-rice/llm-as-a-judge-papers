@@ -181,6 +181,8 @@ interpretable way.
 
 ## 3 Methodology
 
+![](arxiv-2609-06367v1--2afe7fcdcd5a.figures/figure-1.svg)
+
 Figure 1: Overview of uncertainty quantification in rating-based
 multi-agent LLM-as-a-Judge evaluation. We apply conformal prediction to
 multiple LLM judges to construct prediction intervals for their ratings.
