@@ -496,6 +496,8 @@ ECE/Brier/Wrong@0.90/AURC. The table shows that kimi-k2 attains the
 highest accuracy, while claude-sonnet-4 is best calibrated and offers
 the lowest selective risk (lowest ECE, Brier, and AURC).
 
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-2.svg)
+
 Figure 2: Calibration comparison from self-reported confidence. Bars
 compare (a) Expected Calibration Error (ECE; $`M{=}10`$ equal-width bins
 over $`[0,1]`$), (b) Brier score, and (c) Wrong@0.90 (error rate among
@@ -507,6 +509,8 @@ error (Wrong@0.90 $`{=}14.9\%`$), whereas Qwen3-235B-A22B-FP8 is most
 miscalibrated (ECE $`{=}0.417`$, Brier $`{=}0.416`$, Wrong@0.90
 $`{=}47.7\%`$). Results aggregate $`N{=}2{,}817`$ predictions per model;
 lower is better for all three metrics.
+
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-3.svg)
 
 Figure 3: Calibration–accuracy trade-off across models. Each point is a
 model with y-axis accuracy and x-axis ECE (as in Fig. 2); the green
@@ -1133,7 +1137,7 @@ threshold $`\tau^{\star}\!=\!0.66`$). Values are the proportions of
 correctly extracted objectives per model and bin. Source: heat-map in
 Fig. 4, p. 18.
 
-![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-2.webp)
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-4.webp)
 
 Figure 4: Turn-complexity and error patterns. (Left) heat-map accuracies
 (Table 8); (centre) per-turn accuracy curves; (right) turn-count
@@ -1220,7 +1224,7 @@ statistics); (iv) transcript_length_analysis_results.json (aggregates
 used below); (v) add_token_counts_simple.py /
 analyze_transcript_length.py (scripts).
 
-![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-3.webp)
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-5.webp)
 
 Figure 5: Transcript length impact analysis. (a) Length histogram over
 all dialogues with mean/median markers (heavy left mass $`<\!2`$k chars;
@@ -1276,7 +1280,7 @@ track token-based results given the narrow domain vocabulary.
 Differences across tokenizers affect absolute counts but not the
 qualitative ordering across quartiles.
 
-![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-4.webp)
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-6.webp)
 
 Figure 6: Dataset quality analysis (summary statistics). (a) Heatmap
 replicates per-model accuracy by dataset to visualize dispersion. (b)
@@ -1289,6 +1293,8 @@ self-reported confidence $`\{0.84,0.86,0.92\}`$. Together these panels
 substantiate the main-text claim that automated attacks (_Attack600_)
 are harder and less coherent than human-crafted _MHJ_.
 
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-7.svg)
+
 Figure 7: Metacognition under confidence-based selection. (a) Area Under
 the Risk–Coverage curve (AURC): lower is better selective risk when
 accepting only high-confidence instances. claude-sonnet-4 achieves the
@@ -1300,6 +1306,8 @@ claude-sonnet-4 $`14.9\%\rightarrow 6.4\%`$, vs. Qwen3-235B-A22B-FP8
 $`47.7\%\rightarrow 39.7\%`$). These second-order metrics complement
 ECE/Brier by quantifying _operational_ reliability when gating by
 confidence.
+
+![](arxiv-2508-16889v4--8febdfddec9c.figures/figure-8.svg)
 
 Figure 8: Risk–coverage behaviour by model. Curves plot error rate
 (risk; $`y`$) as a function of coverage ($`x`$) when instances are
