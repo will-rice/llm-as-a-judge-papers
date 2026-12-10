@@ -92,6 +92,8 @@ on its construct, target population, audit sample, paired evidence, and
 uncertainty. These analyses are exploratory diagnostics, not a scorer
 leaderboard.
 
+![](arxiv-2610-31678v1--eae7effac5e4.figures/figure-1.svg)
+
 Figure 1: Why high overall scorer accuracy can hide a distorted
 comparison (schematic). Here $`Y`$ is the label from the primary LLM
 rater (Mistral Large 3 2512), and $`\widetilde{Y}`$ is the
@@ -269,6 +271,8 @@ $`23/24=.958`$ on 48 representative rows. Authority rises from $`.633`$
 24 hard rows to $`27/34=.794`$. Wilson intervals are wide and often
 overlap. These summaries describe different sampling plans. They neither
 test temporal drift nor establish a plan-by-arm interaction.
+
+![](arxiv-2610-31678v1--eae7effac5e4.figures/figure-2.svg)
 
 Figure 2: Arm precision changes when the audit sample changes. Points
 show $`\mathrm{TP}/(\mathrm{TP}+\mathrm{FP})`$ against the primary LLM
