@@ -130,6 +130,8 @@ target LLM, as shown in Figure 1(b), this results in sub-optimal
 performance compared to sampling both response types exclusively from
 the target LLM, as illustrated in Figure 1(c).
 
+![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-1.svg)
+
 Figure 1: Distribution deviations between responses from heterogeneous
 source LLMs and the LLaMA3-8B-Instruct target LLM before (a) and after
 (b) DPO fine-tuning, with the prompts from Ultrafeedback (Cui et al., 2024) as input. Subfigure (c) shows the results
@@ -311,7 +313,7 @@ $`y_{w_{t}}`$ from the target during training. This approach enables the
 target LLM to transition smoothly from its distribution to align with
 that of the source LLMs.
 
-![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-1.webp)
+![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-2.webp)
 
 Figure 2: Overview of our proposed WRPO for implicit model fusion.
 
@@ -826,14 +828,20 @@ does not always correlate with real-world benchmark performance.
 Nonetheless, WRPO consistently outperforms the DPO baseline (50.7)
 across all $`\alpha`$ settings.
 
+![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-3.svg)
+
 Figure 3: Internal reward dynamics on Target-SFT model under different
 preference optimization setups. (a) DPO-on: DPO training on on-policy
 preference pairs $`(x,y_{w_{t}},y_{l})`$. (b) DPO-hybrid: DPO training
 on hybrid-policy preference pairs $`(x,y_{w_{s}},y_{l})`$. (c) WRPO
 $`\alpha=0.5`$: WRPO training with $`\alpha`$ increasing from 0 to 0.5.
 
+![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-4.svg)
+
 Figure 4: Results of ablation studies for our WRPO method on
 AlpacaEval-2, utilizing the length-controlled win rate metric.
+
+![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-5.svg)
 
 Figure 5: AlpacaEval-2 length-controlled win rate and hybrid-policy
 internal reward accuracy under different fusion coefficient $`\alpha`$
@@ -1291,6 +1299,8 @@ length-controlled win rates (LC). These findings demonstrate the robust
 performance of WRPO across a range of source model configurations.
 
 ## Appendix E Tuning Strategies for Fusion Coefficient
+
+![](arxiv-2412-03187v2--e6facde4bfc8.figures/figure-6.svg)
 
 Figure 6: Comparisons of dynamic and static tuning strategies for the
 fusion coefficient on AlpacaEval-2, utilizing the length-controlled win
