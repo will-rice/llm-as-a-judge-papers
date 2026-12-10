@@ -64,6 +64,31 @@ GATE_PAPERS = json.loads(
             TopicDecision(False, "title matched excluded term: multimodal"),
         ),
         (
+            "LLM Judges for Videos",
+            "LLM judges score generated videos.",
+            TopicDecision(False, "title matched excluded term: videos"),
+        ),
+        (
+            "LLM-as-a-Judge for Generated Images",
+            "LLM judges score generated images.",
+            TopicDecision(False, "title matched excluded term: images"),
+        ),
+        (
+            "Multi-Modal LLM Judges",
+            "LLM judges for image and text inputs.",
+            TopicDecision(False, "title matched excluded term: multi-modal"),
+        ),
+        (
+            "Actor-Critic Models for Control",
+            "Policy gradients for robot control.",
+            TopicDecision(False, "missing LLM-as-a-judge signal"),
+        ),
+        (
+            "Border Bias in Maps",
+            "Cartographic conventions.",
+            TopicDecision(False, "missing LLM-as-a-judge signal"),
+        ),
+        (
             "Amphista: Bi-directional Multi-head Decoding for Accelerating LLM Inference",
             "We use an LLM judge and report LLM-as-a-judge win rates.",
             TopicDecision(False, "title not about evaluation"),

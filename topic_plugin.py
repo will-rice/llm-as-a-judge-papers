@@ -38,9 +38,11 @@ TASK_PATTERN = re.compile(
     r"|(llm|model)[- ]based (evaluators?|judges?|evaluation)|llm[- ]judges?"
     r"|" + LLM + r" (judges?|evaluators?|graders?|raters?|assessors?)\b"
     r"|" + LLM + r" to (automatically )?(evaluate|judge|assess|score|grade)"
-    r"|(judge|evaluator|critic) (models?|llms?)|generative (judges?|evaluators?)"
+    r"|(?<![\w-])(judge|evaluator|critic) (models?|llms?)"
+    r"|generative (judges?|evaluators?)"
     r"|human-llm agreement|llm response evaluation|reference-free (reasoning )?evaluation"
-    r"|(position|verbosity|length|self-preference|self-enhancement|egocentric|order) bias"
+    r"|\b(position|verbosity|length|self-preference|self-enhancement|egocentric|order)"
+    r" bias"
 )
 
 # Judge methods and benchmarks. Their names collide with other work
@@ -67,8 +69,8 @@ TOPICAL_TITLE = re.compile(
 )
 
 TITLE_EXCLUSION = re.compile(
-    r"\b(image|video|audio|speech|vision|visual|diffusion|text-to-(image|video))\b"
-    r"|multimodal|\bmllms?\b|\bvlms?\b|\blvlms?\b"
+    r"\b(images?|videos?|audio|speech|vision|visual|diffusion|text-to-(image|video))\b"
+    r"|multi-?modal|\bmllms?\b|\bvlms?\b|\blvlms?\b"
 )
 
 CORE_PAPERS = Path(__file__).with_name("core_papers.json")
