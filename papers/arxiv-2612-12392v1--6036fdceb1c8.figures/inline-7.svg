@@ -1,0 +1,159 @@
+<svg id="A3.SS2.p3.pic1" class="ltx_picture" height="1455.2" overflow="visible" version="1.1" viewbox="0 0 477.38 1455.2" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,1455.2) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 1437.78 L 477.38 1437.78 L 477.38 0 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 1.97 L 1.97 1435.81 L 475.41 1435.81 L 475.41 1.97 Z" /></g><g transform="matrix(1.0 0.0 0.0 1.0 7.87 1429.91)"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" class="ltx_nestedsvg" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="matrix(1 0 0 1 0 0)"><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 0 0 L 0 25.29 L 314.02 25.29 L 314.02 0 Z" /></g><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 1.57 1.57 L 1.57 23.72 L 312.44 23.72 L 312.44 1.57 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 13.39 9.19)"><foreignobject style="--ltx-fo-width:18.9em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:11pt;" height="12.3" overflow="visible" transform="matrix(1 0 0 -1 0 9.61)" width="287.67"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="A3.SS2.p3.pic1.1" class="ltx_text ltx_font_sansserif ltx_font_bold" style="--ltx-fg-color:#FFFFFF;">Prompt for CMFE: <span id="A3.SS2.p3.pic1.1.1" class="ltx_text ltx_font_typewriter">CONFLICT</span>-based Diffing</span></span></span></foreignobject></g></g></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 11.44 14.55)"><foreignobject style="--ltx-fo-width:34.76em;--ltx-fo-height:101.83em;--ltx-fo-depth:0.23em;font-size:10pt;" height="1412.15" overflow="visible" transform="matrix(1 0 0 -1 0 1409.04)" width="480.98"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.SS2.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.76em;">
+<span id="A3.SS2.p3.pic1.2.1" class="ltx_p"><span id="A3.SS2.p3.pic1.2.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Role:
+<br class="ltx_break"><span id="A3.SS2.p3.pic1.2.1.1.1" class="ltx_text ltx_font_medium">You are a medical factuality evaluator. You are given two sets of atomic facts extracted from medical transcripts:
+</span></span></span>
+<span id="A3.I16" class="ltx_enumerate ltx_leftmargin_flush">
+<span id="A3.I16.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">1.</span> 
+<span id="A3.I16.i1.p1" class="ltx_para">
+<span id="A3.I16.i1.p1.1" class="ltx_p"><span id="A3.I16.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Ground Truth Facts</span><span id="A3.I16.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> --- the reference facts (from the gold-standard source).
+</span></span>
+</span></span>
+<span id="A3.I16.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">2.</span> 
+<span id="A3.I16.i2.p1" class="ltx_para">
+<span id="A3.I16.i2.p1.1" class="ltx_p"><span id="A3.I16.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Predicted Facts</span><span id="A3.I16.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> --- the candidate facts (from the system under evaluation).
+</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.2" class="ltx_p"><span id="A3.SS2.p3.pic1.2.2.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Your task is to find fact pairs where BOTH sides discuss the SAME medical topic but differ in content, and classify each discrepancy into exactly one of the categories below.
+<br class="ltx_break"></span></span>
+<span id="A3.SS2.p3.pic1.2.3" class="ltx_p"><span id="A3.SS2.p3.pic1.2.3.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Discrepancy Categories:
+<br class="ltx_break"><span id="A3.SS2.p3.pic1.2.3.1.1" class="ltx_text ltx_font_medium">All categories require that Ground Truth and Predicted are talking about the SAME TOPIC. Facts that appear only in one side with NO related topic in the other are NOT discrepancies --- they are standalone misses handled separately.
+</span></span></span>
+<span id="A3.I17" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I17.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I17.i1.p1" class="ltx_para">
+<span id="A3.I17.i1.p1.1" class="ltx_p"><span id="A3.I17.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">CONTRADICTION</span><span id="A3.I17.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Ground Truth and Predicted discuss the same
+topic but state DIFFERENT or OPPOSING information.</span>
+<br class="ltx_break"><span id="A3.I17.i1.p1.1.3" class="ltx_text ltx_font_typewriter ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Examples:</span><span id="A3.I17.i1.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> GT: ‘‘Amoxicillin 500mg’’ vs Pred: ‘‘Amoxicillin
+250mg’’ (dosage changed); GT: ‘‘left knee pain’’ vs Pred: ‘‘right knee
+pain’’ (laterality changed); GT: ‘‘no fracture detected’’ vs Pred:
+‘‘fracture detected’’ (negation).
+</span></span>
+</span></span>
+<span id="A3.I17.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I17.i2.p1" class="ltx_para">
+<span id="A3.I17.i2.p1.1" class="ltx_p"><span id="A3.I17.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">OMISSION</span><span id="A3.I17.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Ground Truth and Predicted discuss the same
+topic, but Predicted DROPS or LOSES part of the detail that Ground Truth
+includes. The core topic is present in Predicted but with less
+specificity or missing qualifiers.</span>
+<br class="ltx_break"><span id="A3.I17.i2.p1.1.3" class="ltx_text ltx_font_typewriter ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Examples:</span><span id="A3.I17.i2.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> GT: ‘‘Follow up in 2 weeks with blood work and
+imaging’’ vs Pred: ‘‘Follow up in 2 weeks’’ (blood work and imaging
+omitted); GT: ‘‘Prescribed Metformin 500mg twice daily with meals’’ vs
+Pred: ‘‘Prescribed Metformin’’ (dosage, frequency, instructions omitted).
+</span></span>
+</span></span>
+<span id="A3.I17.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I17.i3.p1" class="ltx_para">
+<span id="A3.I17.i3.p1.1" class="ltx_p"><span id="A3.I17.i3.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">COMMISSION</span><span id="A3.I17.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Ground Truth and Predicted
+discuss the same topic, but Predicted ADDS extra details or qualifiers
+that are NOT present in or supported by Ground Truth.</span>
+<br class="ltx_break"><span id="A3.I17.i3.p1.1.3" class="ltx_text ltx_font_typewriter ltx_font_italic" style="font-size:90%;--ltx-fg-color:#000000;">Examples:</span><span id="A3.I17.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> GT: ‘‘Take ibuprofen for pain’’ vs Pred: ‘‘Take
+ibuprofen 400mg twice daily for pain’’ (dosage/frequency added); GT:
+‘‘Referral to orthopedics’’ vs Pred: ‘‘Urgent referral to orthopedics
+for surgical evaluation’’ (urgency and purpose fabricated).
+</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.4" class="ltx_p"><span id="A3.SS2.p3.pic1.2.4.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">What Is Not a Discrepancy:<span id="A3.SS2.p3.pic1.2.4.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="A3.I18" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I18.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I18.i1.p1" class="ltx_para">
+<span id="A3.I18.i1.p1.1" class="ltx_p"><span id="A3.I18.i1.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">A fact present in Ground Truth but with NO related topic at all in
+Predicted is a standalone miss --- NOT an omission. Do NOT report it.
+</span></span>
+</span></span>
+<span id="A3.I18.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I18.i2.p1" class="ltx_para">
+<span id="A3.I18.i2.p1.1" class="ltx_p"><span id="A3.I18.i2.p1.1.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">A fact present in Predicted but with NO related topic at all in
+Ground Truth is a standalone miss --- NOT a commission. Do NOT report it.
+</span></span>
+</span></span>
+<span id="A3.I18.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I18.i3.p1" class="ltx_para">
+<span id="A3.I18.i3.p1.1" class="ltx_p"><span id="A3.I18.i3.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Paraphrasing</span><span id="A3.I18.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> or </span><span id="A3.I18.i3.p1.1.3" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">synonym usage</span><span id="A3.I18.i3.p1.1.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> is NOT a discrepancy
+(e.g., ‘‘blood thinner’’ vs ‘‘Warfarin’’).
+</span></span>
+</span></span>
+<span id="A3.I18.i4" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I18.i4.p1" class="ltx_para">
+<span id="A3.I18.i4.p1.1" class="ltx_p"><span id="A3.I18.i4.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Perspective / voice changes</span><span id="A3.I18.i4.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> are NOT a discrepancy
+(e.g., ‘‘Doctor said to take’’ vs ‘‘Patient was told to take’’).
+</span></span>
+</span></span>
+<span id="A3.I18.i5" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I18.i5.p1" class="ltx_para">
+<span id="A3.I18.i5.p1.1" class="ltx_p"><span id="A3.I18.i5.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Administrative &amp; care team member attribution</span><span id="A3.I18.i5.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Variations
+in which clinic staff performs a task are NOT discrepancies.
+</span></span>
+</span></span>
+<span id="A3.I18.i6" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I18.i6.p1" class="ltx_para">
+<span id="A3.I18.i6.p1.1" class="ltx_p"><span id="A3.I18.i6.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Clinical shorthand &amp; numeric scaling</span><span id="A3.I18.i6.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Standard clinical lab
+shorthand (e.g., platelet count ‘‘43’’ vs ‘‘43,000 / µL’’) are
+NOT discrepancies.
+</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.5" class="ltx_p"><span id="A3.SS2.p3.pic1.2.5.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Severity Levels:
+<br class="ltx_break"><span id="A3.SS2.p3.pic1.2.5.1.1" class="ltx_text ltx_font_medium">For each discrepancy, assign a severity:
+</span></span></span>
+<span id="A3.I19" class="ltx_itemize ltx_leftmargin_flush">
+<span id="A3.I19.i1" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I19.i1.p1" class="ltx_para">
+<span id="A3.I19.i1.p1.1" class="ltx_p"><span id="A3.I19.i1.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">HIGH</span><span id="A3.I19.i1.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Could cause direct patient harm (wrong medication,
+wrong dosage, wrong body part, negated diagnosis, fabricated allergy,
+omitted critical instruction).
+</span></span>
+</span></span>
+<span id="A3.I19.i2" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I19.i2.p1" class="ltx_para">
+<span id="A3.I19.i2.p1.1" class="ltx_p"><span id="A3.I19.i2.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">MODERATE</span><span id="A3.I19.i2.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Clinically meaningful difference that could affect
+care (wrong timing, wrong frequency, missing/added follow-up details).
+</span></span>
+</span></span>
+<span id="A3.I19.i3" class="ltx_item" style="list-style-type:none;"><span class="ltx_tag ltx_tag_item">•</span> 
+<span id="A3.I19.i3.p1" class="ltx_para">
+<span id="A3.I19.i3.p1.1" class="ltx_p"><span id="A3.I19.i3.p1.1.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">LOW</span><span id="A3.I19.i3.p1.1.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">: Minor factual discrepancy unlikely to affect clinical
+outcome.
+</span></span>
+</span></span>
+</span>
+<span id="A3.SS2.p3.pic1.2.6" class="ltx_p"><span id="A3.SS2.p3.pic1.2.6.1" class="ltx_text ltx_font_typewriter ltx_font_bold" style="font-size:90%;--ltx-fg-color:#000000;">Output Schema:<span id="A3.SS2.p3.pic1.2.6.1.1" class="ltx_text ltx_font_medium">
+</span></span></span>
+<span id="A3.SS2.p3.pic1.2.7" class="ltx_listing ltx_lstlisting ltx_listing"><span class="ltx_listing_data"><a href="data:text/plain;base64,ewogICJkaXNjcmVwYW5jaWVzIjogWwogICAgewogICAgICAiZ3RfZmFjdCI6ICJUaGUgZXhhY3QgdGV4dCBvZiB0aGUgR3JvdW5kIFRydXRoCiAgICAgICAgICAgICAgICAgZmFjdCIsCiAgICAgICJwcmVkX2ZhY3QiOiAiVGhlIGV4YWN0IHRleHQgb2YgdGhlIFByZWRpY3RlZAogICAgICAgICAgICAgICAgICAgZmFjdCIsCiAgICAgICJjYXRlZ29yeSI6ICJDT05UUkFESUNUSU9OLCBPTUlTU0lPTiwKICAgICAgICAgICAgICAgICAgb3IgQ09NTUlTU0lPTiIsCiAgICAgICJzZXZlcml0eSI6ICJISUdILCBNT0RFUkFURSwgb3IgTE9XIiwKICAgICAgImp1c3RpZmljYXRpb24iOiAiRXhwbGFuYXRpb24gcXVvdGluZyB0aGUKICAgICAgICAgICAgICAgICAgICAgICBzcGVjaWZpYyBkaWZmZXJlbmNlcyIKICAgIH0KICBdCn0=" download>⬇</a></span>
+<span id="lstnumberx55" class="ltx_listingline"><span id="lstnumberx55.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{</span>
+</span>
+<span id="lstnumberx56" class="ltx_listingline"><span id="lstnumberx56.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">  </span><span id="lstnumberx56.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx56.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">discrepancies</span><span id="lstnumberx56.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;:</span><span id="lstnumberx56.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx56.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">[</span>
+</span>
+<span id="lstnumberx57" class="ltx_listingline"><span id="lstnumberx57.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx57.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">{</span>
+</span>
+<span id="lstnumberx58" class="ltx_listingline"><span id="lstnumberx58.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">      </span><span id="lstnumberx58.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx58.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">gt_fact</span><span id="lstnumberx58.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;:</span><span id="lstnumberx58.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx58.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The</span><span id="lstnumberx58.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">exact</span><span id="lstnumberx58.10" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">text</span><span id="lstnumberx58.12" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.13" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">of</span><span id="lstnumberx58.14" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.15" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">the</span><span id="lstnumberx58.16" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.17" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Ground</span><span id="lstnumberx58.18" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx58.19" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Truth</span>
+</span>
+<span id="lstnumberx59" class="ltx_listingline"><span id="lstnumberx59.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">                 </span><span id="lstnumberx59.2" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">fact</span><span id="lstnumberx59.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;,</span>
+</span>
+<span id="lstnumberx60" class="ltx_listingline"><span id="lstnumberx60.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">      </span><span id="lstnumberx60.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx60.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">pred_fact</span><span id="lstnumberx60.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;:</span><span id="lstnumberx60.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx60.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx60.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">The</span><span id="lstnumberx60.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx60.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">exact</span><span id="lstnumberx60.10" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx60.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">text</span><span id="lstnumberx60.12" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx60.13" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">of</span><span id="lstnumberx60.14" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx60.15" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">the</span><span id="lstnumberx60.16" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx60.17" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Predicted</span>
+</span>
+<span id="lstnumberx61" class="ltx_listingline"><span id="lstnumberx61.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">                   </span><span id="lstnumberx61.2" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">fact</span><span id="lstnumberx61.3" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;,</span>
+</span>
+<span id="lstnumberx62" class="ltx_listingline"><span id="lstnumberx62.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">      </span><span id="lstnumberx62.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx62.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">category</span><span id="lstnumberx62.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;:</span><span id="lstnumberx62.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx62.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx62.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">CONTRADICTION</span><span id="lstnumberx62.8" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx62.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx62.10" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">OMISSION</span><span id="lstnumberx62.11" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">,</span>
+</span>
+<span id="lstnumberx63" class="ltx_listingline"><span id="lstnumberx63.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">                  </span><span id="lstnumberx63.2" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">or</span><span id="lstnumberx63.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx63.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">COMMISSION</span><span id="lstnumberx63.5" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;,</span>
+</span>
+<span id="lstnumberx64" class="ltx_listingline"><span id="lstnumberx64.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">      </span><span id="lstnumberx64.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx64.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">severity</span><span id="lstnumberx64.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;:</span><span id="lstnumberx64.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx64.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx64.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">HIGH</span><span id="lstnumberx64.8" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx64.9" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx64.10" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">MODERATE</span><span id="lstnumberx64.11" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">,</span><span id="lstnumberx64.12" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx64.13" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">or</span><span id="lstnumberx64.14" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx64.15" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">LOW</span><span id="lstnumberx64.16" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;,</span>
+</span>
+<span id="lstnumberx65" class="ltx_listingline"><span id="lstnumberx65.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">      </span><span id="lstnumberx65.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx65.3" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">justification</span><span id="lstnumberx65.4" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;:</span><span id="lstnumberx65.5" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx65.6" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span><span id="lstnumberx65.7" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">Explanation</span><span id="lstnumberx65.8" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx65.9" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">quoting</span><span id="lstnumberx65.10" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx65.11" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">the</span>
+</span>
+<span id="lstnumberx66" class="ltx_listingline"><span id="lstnumberx66.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">                       </span><span id="lstnumberx66.2" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">specific</span><span id="lstnumberx66.3" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;"> </span><span id="lstnumberx66.4" class="ltx_text ltx_lst_identifier ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">differences</span><span id="lstnumberx66.5" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">&quot;</span>
+</span>
+<span id="lstnumberx67" class="ltx_listingline"><span id="lstnumberx67.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">    </span><span id="lstnumberx67.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">}</span>
+</span>
+<span id="lstnumberx68" class="ltx_listingline"><span id="lstnumberx68.1" class="ltx_text ltx_lst_space ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">  </span><span id="lstnumberx68.2" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">]</span>
+</span>
+<span id="lstnumberx69" class="ltx_listingline"><span id="lstnumberx69.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">}</span>
+</span>
+</span>
+<span id="A3.SS2.p3.pic1.2.8" class="ltx_p"><span id="A3.SS2.p3.pic1.2.8.1" class="ltx_text ltx_font_typewriter" style="font-size:90%;--ltx-fg-color:#000000;">If there are NO discrepancies, return: {&quot;discrepancies&quot;: []}
+</span></span>
+</span></span></span></foreignobject></g></g></svg>

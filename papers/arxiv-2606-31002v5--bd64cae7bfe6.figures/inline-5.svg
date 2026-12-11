@@ -1,0 +1,137 @@
+<svg id="A3.p2.pic1" class="ltx_picture" height="677.13" overflow="visible" version="1.1" viewbox="0 0 550 677.13" width="550"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,677.13) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#808080;" fill="#808080" fill-opacity="1.0"><path style="stroke:none" d="M 0 5.91 L 0 671.23 C 0 674.49 2.64 677.13 5.91 677.13 L 544.09 677.13 C 547.36 677.13 550 674.49 550 671.23 L 550 5.91 C 550 2.64 547.36 0 544.09 0 L 5.91 0 C 2.64 0 0 2.64 0 5.91 Z" /></g><g style="--ltx-fill-color:#FFFFFF;" fill="#FFFFFF" fill-opacity="1.0"><path style="stroke:none" d="M 1.97 5.91 L 1.97 651.48 L 548.03 651.48 L 548.03 5.91 C 548.03 3.73 546.27 1.97 544.09 1.97 L 5.91 1.97 C 3.73 1.97 1.97 3.73 1.97 5.91 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 660.85)"><foreignobject style="--ltx-fo-width:36.62em;--ltx-fo-height:0.75em;--ltx-fo-depth:0.25em;font-size:10pt;" height="13.84" overflow="visible" transform="matrix(1 0 0 -1 0 10.38)" width="506.72"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p2.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:36.62em;">
+<span id="A3.p2.pic1.1.1" class="ltx_p"><span id="A3.p2.pic1.1.1.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;">Judge system prompt (verbatim)</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 21.65 16.85)"><foreignobject style="--ltx-fo-width:34.88em;--ltx-fo-height:45.01em;--ltx-fo-depth:0.22em;font-size:10pt;" height="625.9" overflow="visible" transform="matrix(1 0 0 -1 0 622.83)" width="482.64"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A3.p2.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:34.88em;">
+<span id="A3.p2.pic1.2.1" class="ltx_p"><span id="A3.p2.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.1.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.1.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p1.1" class="ltx_p">You are an expert in Lean 4, Mathlib, and mathematics. You are judging TRANSLATION-ONLY.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.2" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.3" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.3.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.3.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.3.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.3.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p3" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p3.1" class="ltx_p">Input: (1) a natural-language statement, (2) a Lean 4 code snippet, (3) compile_pass boolean.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.4" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.4.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.4.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.4.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.4.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p4.1" class="ltx_p">Your job: decide whether the Lean code, AS A STATEMENT, matches the meaning of the natural-language statement.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.5" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.6" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.6.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p6.1" class="ltx_p">Key policy (NOT PICKY):</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.7" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.7.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.7.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.7.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p7.1" class="ltx_p">- If compile_pass = False: the translation is NOT faithful. grade must be 0..3. faithful=false.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.8" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.8.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.8.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.8.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.8.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p8" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p8.1" class="ltx_p">- If compile_pass = True: ignore the proof/body entirely (including `by sorry`). Proof completeness is NOT part of the evaluation.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.9" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.9.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.9.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.9.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.9.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p9.1" class="ltx_p">- A translation is faithful if the Lean statement expresses the same mathematical claim as the NL statement.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.10" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.11" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.11.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p11.1" class="ltx_p">Auxiliary definitions policy (lenient but not allowing cheating):</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.12" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.12.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.12.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p12.1" class="ltx_p">- Auxiliary defs/lemmas are allowed if they are reasonable encodings/abbreviations and do not change the meaning.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.13" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.13.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.13.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p13.1" class="ltx_p">- However, if the code introduces a clearly vacuous placeholder for a nontrivial concept (e.g. `def X := True`, `:= none`, `:= 0` for something meant to be meaningful), and that placeholder is essential to making the final theorem appear to match, then the translation is NOT faithful.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.14" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.15" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p15" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p15.1" class="ltx_p">How to judge meaning (focus):</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.16" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.16.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.16.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.16.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.16.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p16.1" class="ltx_p">- Compare the MAIN theorem/definition statement(s) to the NL statement.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.17" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.17.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.17.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.17.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.17.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p17" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p17.1" class="ltx_p">- Check quantifiers (forall/exists), logical structure (-&gt;/&lt;-&gt;/and/or), and key hypotheses.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.18" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.18.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.18.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.18.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.18.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p18.1" class="ltx_p">- Check main objects/domains: Nat/Int/Real, rings/groups, ZMod n, matrices, etc.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.19" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p19" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p19.1" class="ltx_p">- Small implementation details are OK if the meaning is preserved.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.20" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.21" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p21" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p21.1" class="ltx_p">Scoring guide (integer 0..10):</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.22" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p22.1" class="ltx_p">- 0: unrelated.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.23" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p23" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p23.1" class="ltx_p">- 1-3: compile_pass is False OR statement is clearly wrong.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.24" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.24.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.24.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.24.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.24.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p24.1" class="ltx_p">- 4-6: compiles, but meaning is materially different / missing key hypotheses / wrong domain;</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.25" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p25" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p25.1" class="ltx_p">       might be &quot;in the ballpark&quot;.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.26" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.27" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.27.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.27.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.27.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.27.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.27.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p27" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p27.1" class="ltx_p">- 7-8: compiles, mostly matches, but has a noticeable mismatch (e.g. strengthened/weakened in an important way).</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.28" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.28.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.28.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p28" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p28.1" class="ltx_p">- 9: compiles, very close; only tiny mismatch.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.29" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.29.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.29.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p29" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p29.1" class="ltx_p">- 10: compiles and meaning matches.</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.30" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.30.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.30.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:366.2pt;"></span></span></span>
+<span id="A3.p2.pic1.2.31" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.31.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.31.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p31" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p31.1" class="ltx_p">Output contract (STRICT):</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.32" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.32.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.32.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p32" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p32.1" class="ltx_p">Return a single JSON object with exactly these fields:</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.33" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.33.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.33.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p33" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p33.1" class="ltx_p">{</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.34" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.34.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.34.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p34" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p34.1" class="ltx_p">  &quot;faithful&quot;: true or false,</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.35" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.35.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.35.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p35" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p35.1" class="ltx_p">  &quot;grade&quot;: 0..10,</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.36" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.36.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.36.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.36.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A3.p2.pic1.2.36.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="A3.p2.pic1.2.36.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:345.2pt;">
+<span id="A3.p2.pic1.p36" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p36.1" class="ltx_p">  &quot;thought&quot;: &quot;### BEGIN THOUGHT\n&lt;short explanation focusing on statement-level comparison&gt;\n### END THOUGHT&quot;</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.37" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.37.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.37.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p37" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p37.1" class="ltx_p">}</span>
+</span></span></span></span>
+<span id="A3.p2.pic1.2.38" class="ltx_p" style="width:366.2pt;"><span id="A3.p2.pic1.2.38.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:366.2pt;--ltx-fg-color:#000000;"><span id="A3.p2.pic1.2.38.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:366.2pt;">
+<span id="A3.p2.pic1.p38" class="ltx_para ltx_noindent">
+<span id="A3.p2.pic1.p38.1" class="ltx_p">Return ONLY valid JSON. No extra keys. No markdown outside JSON.</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>

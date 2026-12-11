@@ -1,0 +1,80 @@
+<svg id="A1.SS1.p3.pic1" class="ltx_picture" height="470.13" overflow="visible" version="1.1" viewbox="0 0 477.38 470.13" width="477.38"><g style="--ltx-stroke-color:#000000;--ltx-fill-color:#000000;" fill="#000000" stroke="#000000" stroke-width="0.4pt" transform="translate(0,470.13) matrix(1 0 0 -1 0 0)"><g style="--ltx-fill-color:#666666;" fill="#666666" fill-opacity="1.0"><path style="stroke:none" d="M 0 3.46 L 0 466.67 C 0 468.58 1.55 470.13 3.46 470.13 L 473.92 470.13 C 475.83 470.13 477.38 468.58 477.38 466.67 L 477.38 3.46 C 477.38 1.55 475.83 0 473.92 0 L 3.46 0 C 1.55 0 0 1.55 0 3.46 Z" /></g><g style="--ltx-fill-color:#F9F9F9;" fill="#F9F9F9" fill-opacity="1.0"><path style="stroke:none" d="M 0.69 3.46 L 0.69 449.8 L 476.68 449.8 L 476.68 3.46 C 476.68 1.93 475.45 0.69 473.92 0.69 L 3.46 0.69 C 1.93 0.69 0.69 1.93 0.69 3.46 Z" /></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 456.85)"><foreignobject style="--ltx-fo-width:29.63em;--ltx-fo-height:0.63em;--ltx-fo-depth:0.18em;font-size:10pt;" height="11.07" overflow="visible" transform="matrix(1 0 0 -1 0 8.65)" width="410"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.p3.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:29.63em;">
+<span id="A1.SS1.p3.pic1.1.1" class="ltx_p"><span id="A1.SS1.p3.pic1.1.1.1" class="ltx_text ltx_font_bold" style="font-size:90%;--ltx-fg-color:#FFFFFF;">Consistency</span></span>
+</span></span></span></foreignobject></g><g fill-opacity="1.0" transform="matrix(1.0 0.0 0.0 1.0 20.38 15.27)"><foreignobject style="--ltx-fo-width:33.4em;--ltx-fo-height:30.55em;--ltx-fo-depth:0.2em;font-size:10pt;" height="425.49" overflow="visible" transform="matrix(1 0 0 -1 0 422.73)" width="462.16"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="A1.SS1.p3.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_bottom" style="width:33.4em;">
+<span id="A1.SS1.p3.pic1.2.1" class="ltx_p"><span id="A1.SS1.p3.pic1.2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.1.1.3" class="ltx_text ltx_inline-block" style="width:18.9pt;"> </span><span id="A1.SS1.p3.pic1.2.1.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:296.7pt;">
+<span id="A1.SS1.p3.pic1.p1" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p1.1" class="ltx_p">  You will be given a news article. You will then be given one summary</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.2" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.2.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.2.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p2" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p2.1" class="ltx_p">  written for this article.</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.3" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.3.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.3.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.4" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.4.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.4.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p4" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p4.1" class="ltx_p">  Your task is to rate the summary on one metric.</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.5" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.5.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.5.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.6" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.6.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.6.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.6.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.6.1.3" class="ltx_text ltx_inline-block" style="width:18.9pt;"> </span><span id="A1.SS1.p3.pic1.2.6.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:296.7pt;">
+<span id="A1.SS1.p3.pic1.p6" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p6.1" class="ltx_p">  Please make sure you read and understand these instructions carefully.</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.7" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.7.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.7.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.7.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.7.1.3" class="ltx_text ltx_inline-block" style="width:18.9pt;"> </span><span id="A1.SS1.p3.pic1.2.7.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:296.7pt;">
+<span id="A1.SS1.p3.pic1.p7" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p7.1" class="ltx_p">  Please keep this document open while reviewing, and refer to it as needed.</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.8" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.8.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.8.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.9" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.9.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.9.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p9" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p9.1" class="ltx_p">  Evaluation Criteria:</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.10" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.10.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.10.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.11" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.11.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.11.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.11.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.11.1.3" class="ltx_text ltx_inline-block" style="width:18.9pt;"> </span><span id="A1.SS1.p3.pic1.2.11.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:296.7pt;">
+<span id="A1.SS1.p3.pic1.p11" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p11.1" class="ltx_p">  Consistency (1-5) - the factual alignment between the summary and the</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.12" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.12.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.12.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.12.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.12.1.3" class="ltx_text ltx_inline-block" style="width:18.9pt;"> </span><span id="A1.SS1.p3.pic1.2.12.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:296.7pt;">
+<span id="A1.SS1.p3.pic1.p12" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p12.1" class="ltx_p">  summarized source. A factually consistent summary contains only statements</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.13" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.13.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.13.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.13.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="A1.SS1.p3.pic1.2.13.1.3" class="ltx_text ltx_inline-block" style="width:18.9pt;"> </span><span id="A1.SS1.p3.pic1.2.13.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:296.7pt;">
+<span id="A1.SS1.p3.pic1.p13" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p13.1" class="ltx_p">  that are entailed by the source document. Annotators were also asked to</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.14" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.14.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.14.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p14" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p14.1" class="ltx_p">  penalize summaries that contained hallucinated facts.</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.15" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.15.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.15.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.16" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.16.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.16.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p16" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p16.1" class="ltx_p">  Source Text:</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.17" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.17.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.17.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.18" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.18.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.18.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p18" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p18.1" class="ltx_p">  {{Document}}</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.19" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.19.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.19.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.20" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.20.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.20.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p20" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p20.1" class="ltx_p">  Summary:</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.21" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.21.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.21.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.22" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.22.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.22.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p22" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p22.1" class="ltx_p">  {{Summary}}</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.23" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.23.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.23.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.24" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.24.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.24.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p24" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p24.1" class="ltx_p">  Evaluation Form (scores ONLY):</span>
+</span></span></span></span>
+<span id="A1.SS1.p3.pic1.2.25" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.25.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.25.1.1" class="ltx_inline-logical-block ltx_parbox ltx_pruned_first ltx_align_top" style="width:315.6pt;"></span></span></span>
+<span id="A1.SS1.p3.pic1.2.26" class="ltx_p" style="width:315.6pt;"><span id="A1.SS1.p3.pic1.2.26.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="font-size:90%;width:315.6pt;--ltx-fg-color:#000000;"><span id="A1.SS1.p3.pic1.2.26.1.1" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:315.6pt;">
+<span id="A1.SS1.p3.pic1.p26" class="ltx_para ltx_noindent">
+<span id="A1.SS1.p3.pic1.p26.1" class="ltx_p">  - Consistency:</span>
+</span></span></span></span>
+</span></span></span></foreignobject></g></g></svg>
