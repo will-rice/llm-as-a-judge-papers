@@ -6,17 +6,7 @@ backfill:
     continuation: null
     covered_from: '2023-05-04T00:00:00Z'
 continuations: {}
-failures:
-  arxiv:2512.01198v2:
-  - error: 'conversion input HTTP 404: https://arxiv.org/pdf/2512.01198v2'
-    occurred_at: '2026-12-11T02:31:49.035326Z'
-  - error: 'conversion input HTTP 404: https://arxiv.org/pdf/2512.01198v2'
-    occurred_at: '2026-12-11T02:33:07.856178Z'
-  arxiv:2608.05353v2:
-  - error: 'conversion input HTTP 404: https://arxiv.org/pdf/2608.05353v2'
-    occurred_at: '2026-12-11T02:31:49.035326Z'
-  - error: 'conversion input HTTP 404: https://arxiv.org/pdf/2608.05353v2'
-    occurred_at: '2026-12-11T02:33:07.856178Z'
+failures: {}
 fetched_through:
   arxiv: '2026-12-11T02:31:20.957902Z'
   huggingface: '2026-12-11T02:31:20.957902Z'
