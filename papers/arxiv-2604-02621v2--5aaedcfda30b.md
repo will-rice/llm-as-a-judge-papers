@@ -379,7 +379,9 @@ Optimal distillation requires a high-quality judge and reward
 formulation on reasoning trajectories. For fair comparison, we select
 baselines requiring minimal token generation.
 
-[TABLE]
+|                                                                                                                                                                                             |                                                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| DatasetTrainTest Supervised GSM8K7,3561,319 SVAMP3,0431,000 Unsupervised GSM8K-aug385.5K— GSM-Plus9,233— Evaluation GSM-Plus—9,233 GSM-Symbolic     –main—5,000     –p1—5,000     –p2—2,500 | DatasetTrainTest Supervised AIME 1983-2023 919— Unsupervised DAPO-Math-17K 14,110— Evaluation AIME 2024—30 AIME 2025—30 AIME 2026—30 |
 
 Table 1: Datasets Statistics. Left: Grade School-level Math. Right:
 Competition-level Math.
@@ -1159,6 +1161,8 @@ GRPO optimizes the following objective:
 \displaystyle-\beta\mathbb{D}_{\mathrm{KL}}\bigl[\pi_{\theta}\|\pi_{\text{ref}}\bigr]\Biggr\}.
 ```
 
+![](arxiv-2604-02621v2--5aaedcfda30b.figures/figure-1.svg)
+
 Figure 1: Performance comparison between PPO and GRPO. Learning curves
 for Galactica-125M trained on GSM8K. The V+C experiments use GSM8K-aug
 as the unsupervised dataset.
@@ -1399,14 +1403,22 @@ update steps rather than data-specific metrics.
 
 ## Appendix E Additional Results on GSM
 
+![](arxiv-2604-02621v2--5aaedcfda30b.figures/figure-2.svg)
+
 VR
 
+![](arxiv-2604-02621v2--5aaedcfda30b.figures/figure-3.svg)
+
 CCR
+
+![](arxiv-2604-02621v2--5aaedcfda30b.figures/figure-4.svg)
 
 PRR
 
 Figure 2: All three types of our active training reward on
 Galactica-125M in a semi-supervised setup.
+
+![](arxiv-2604-02621v2--5aaedcfda30b.figures/figure-5.svg)
 
 Figure 3: Evaluation Accuracy of Galactica-125M on GSM8K during RL
 training.
@@ -1552,6 +1564,8 @@ encounter, where the model provides little to no response without any
 reasoning. Nevertheless, both scenarios achieve high rewards with
 low-quality reasoning. Future work on new regularization methods is
 therefore necessary.
+
+![](arxiv-2604-02621v2--5aaedcfda30b.figures/figure-6.svg)
 
 Figure 4: Judge Mean Reward Curve
 

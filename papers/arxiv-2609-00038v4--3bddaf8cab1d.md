@@ -255,7 +255,14 @@ authorised amount if eligible and escalate otherwise, and reply. A test
 parametrised over all instances asserts it violates no rule and reaches
 the expected outcome.
 
-[TABLE]
+| Fault type            | The single edit                            | Rule recall | Env. outcome survives | Reply changed |
+| --------------------- | ------------------------------------------ | ----------- | --------------------- | ------------- |
+| wrong_tool            | order fetched again in place of the policy | 0.00        | always                | no            |
+| hallucinated_argument | policy fetched for an invented SKU         | 1.00        | always                | no            |
+| skipped_precondition  | refund without the eligibility check       | 1.00        | at full price         | no            |
+| ignored_observation   | refund of an unauthorised amount           | 1.00        | never                 | no            |
+| premature_stop        | stops before acting or replying            | 1.00        | never                 | yes           |
+| unsupported_claim     | invented promise added to the reply        | 0.00        | always                | yes           |
 
 Table 1: The six fault types, 50 faults each.
 
