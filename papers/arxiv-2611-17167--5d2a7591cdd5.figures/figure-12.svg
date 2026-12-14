@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="42pt" height="42pt" viewBox="0 0 42 42">
+<path transform="matrix(1,0,0,-1,0,42)" d="M40 21C40 31.49341 31.49341 40 21 40 10.50659 40 2 31.49341 2 21 2 10.50659 10.50659 2 21 2 31.49341 2 40 10.50659 40 21" fill="#eeeeef" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,0,42)" stroke-width="3" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M40 21C40 31.49341 31.49341 40 21 40 10.50659 40 2 31.49341 2 21 2 10.50659 10.50659 2 21 2 31.49341 2 40 10.50659 40 21"/>
+<path transform="matrix(1,0,0,-1,0,42)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#102139" d="M12 30H8V12H12M30 30H34V12H30M14 21H28M23 26 28 21 23 16"/>
+</svg>
