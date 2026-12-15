@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1018 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1021 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                          | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-12T05:17:14+00:00 | arxiv:2612.19660v1 | [Decision Models as Safety Judges for LLM Agents: An Empirical Study](papers/arxiv-2612-19660v1--05093c22a0f1.md)                                                                              | arxiv       |
+| 2026-12-11T23:40:28+00:00 | arxiv:2612.19492v1 | [Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems](papers/arxiv-2612-19492v1--358c46c0141a.md)                             | arxiv       |
+| 2026-12-11T19:04:43+00:00 | arxiv:2612.19275v1 | [Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations](papers/arxiv-2612-19275v1--bc868d5d0d2a.md)                                                                      | arxiv       |
 | 2026-12-10T16:17:08+00:00 | arxiv:2612.17026v1 | [Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation](papers/arxiv-2612-17026v1--04048e05e8c0.md)          | arxiv       |
 | 2026-12-09T19:44:15+00:00 | arxiv:2612.15729v1 | [Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot](papers/arxiv-2612-15729v1--0b7582a130ad.md)                                                                                  | arxiv       |
 | 2026-12-08T03:25:07+00:00 | arxiv:2612.12392v1 | [Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe](papers/arxiv-2612-12392v1--6036fdceb1c8.md)                                                         | arxiv       |
@@ -40,9 +43,6 @@ The 30 most recent of 1018 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-25T22:07:56+00:00 | arxiv:2611.35264v1 | [Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages](papers/arxiv-2611-35264v1--a2ebb49ba6f1.md)                                                            | arxiv       |
 | 2026-11-25T20:20:23+00:00 | arxiv:2611.35187v1 | [Judge AI: A Case-Study of Large Language Models as Judges](papers/arxiv-2611-35187v1--33fcbe4a94bc.md)                                                                                        | arxiv       |
 | 2026-11-25T16:05:46+00:00 | arxiv:2611.34617v1 | [Evaluating More with Less: Black-Box Test Selection for AI Agents](papers/arxiv-2611-34617v1--2fca85813c9e.md)                                                                                | arxiv       |
-| 2026-11-24T18:05:47+00:00 | arxiv:2611.33065v1 | [Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges](papers/arxiv-2611-33065v1--c7ea97c6a764.md)                                                   | arxiv       |
-| 2026-11-24T17:32:40+00:00 | arxiv:2611.33012v1 | [Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study](papers/arxiv-2611-33012v1--fd4227956bd4.md)                                                                            | arxiv       |
-| 2026-11-24T08:17:22+00:00 | arxiv:2611.32166v1 | [RightDiff: Learning Generative Reward Models to Judge by the Right Differences](papers/arxiv-2611-32166v1--6a08cd065b3a.md)                                                                   | arxiv       |
 
 <!-- papers-index:end -->
 
