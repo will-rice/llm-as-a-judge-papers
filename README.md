@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1027 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1029 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-15T18:35:31+00:00 | arxiv:2612.25066v1 | [From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics](papers/arxiv-2612-25066v1--3d7cab497ffd.md)                                                   | arxiv       |
+| 2026-12-15T09:30:53+00:00 | arxiv:2612.24087v1 | [Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](https://arxiv.org/abs/2612.24087v1)                                                                      | arxiv       |
 | 2026-12-14T20:13:17+00:00 | arxiv:2612.23275v1 | [Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling](papers/arxiv-2612-23275v1--5e47ee7013de.md)                   | arxiv       |
 | 2026-12-14T17:18:21+00:00 | arxiv:2612.22722v1 | [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](papers/arxiv-2612-22722v1--11ba5f027377.md)                                                     | arxiv       |
 | 2026-12-14T15:47:37+00:00 | arxiv:2612.22542v1 | [Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering](papers/arxiv-2612-22542v1--b0429cea72c4.md)                   | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 1027 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-01T00:00:00+00:00 | arxiv:2612.02431   | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](papers/arxiv-2612-02431--f656d180b360.md)                                                                        | huggingface |
 | 2026-11-30T20:47:46+00:00 | arxiv:2612.00337v1 | [SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs](papers/arxiv-2612-00337v1--818b206da1b8.md)                                                   | arxiv       |
 | 2026-11-30T09:02:07+00:00 | arxiv:2611.40719v1 | [When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?](papers/arxiv-2611-40719v1--cf707f398db3.md)                                                                    | arxiv       |
-| 2026-11-27T21:04:08+00:00 | arxiv:2611.38282v1 | [LLM Judges Can Encode More About Summary Quality Than Their Scores Report](papers/arxiv-2611-38282v1--2f200daa3423.md)                                                                  | arxiv       |
-| 2026-11-27T17:52:26+00:00 | arxiv:2611.37828v1 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](papers/arxiv-2611-37828v1--f923e3a89f54.md)                                                                               | arxiv       |
 
 <!-- papers-index:end -->
 
