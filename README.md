@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1029 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1031 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                    | Source      |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| 2026-12-17T01:06:13+00:00 | arxiv:2612.27710v1 | [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](papers/arxiv-2612-27710v1--7124739db78f.md)                                                   | arxiv       |
+| 2026-12-16T13:13:52+00:00 | arxiv:2612.26537v1 | [Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability](papers/arxiv-2612-26537v1--5eb4c3381e39.md)                                                         | arxiv       |
 | 2026-12-15T18:35:31+00:00 | arxiv:2612.25066v1 | [From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics](papers/arxiv-2612-25066v1--3d7cab497ffd.md)                                                   | arxiv       |
 | 2026-12-15T09:30:53+00:00 | arxiv:2612.24087v1 | [Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](papers/arxiv-2612-24087v1--84639a3fa61f.md)                                                              | arxiv       |
 | 2026-12-14T20:13:17+00:00 | arxiv:2612.23275v1 | [Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling](papers/arxiv-2612-23275v1--5e47ee7013de.md)                   | arxiv       |
@@ -41,8 +43,6 @@ The 30 most recent of 1029 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-01T07:32:34+00:00 | arxiv:2612.01182v1 | [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](papers/arxiv-2612-01182v1--d8a7409d821a.md)                                                                 | arxiv       |
 | 2026-12-01T00:15:27+00:00 | arxiv:2612.00597v1 | [One Construct, Many Names: Synonyms Yield Divergent LLM Judgements](papers/arxiv-2612-00597v1--bb1195924776.md)                                                                         | arxiv       |
 | 2026-12-01T00:00:00+00:00 | arxiv:2612.02431   | [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](papers/arxiv-2612-02431--f656d180b360.md)                                                                        | huggingface |
-| 2026-11-30T20:47:46+00:00 | arxiv:2612.00337v1 | [SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs](papers/arxiv-2612-00337v1--818b206da1b8.md)                                                   | arxiv       |
-| 2026-11-30T09:02:07+00:00 | arxiv:2611.40719v1 | [When Agreement Hides Disagreement: Are We Evaluating LLM Judges Fairly?](papers/arxiv-2611-40719v1--cf707f398db3.md)                                                                    | arxiv       |
 
 <!-- papers-index:end -->
 
