@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1033 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1034 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                    | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-17T19:26:09+00:00 | arxiv:2612.29571v1 | [LLMs Judge You Harshly When You Speak Figuratively](papers/arxiv-2612-29571v1--e15c381336f2.md)                                                                                         | arxiv  |
 | 2026-12-17T18:34:13+00:00 | arxiv:2612.29341v1 | [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](papers/arxiv-2612-29341v1--bc23af871032.md)                                  | arxiv  |
 | 2026-12-17T16:03:49+00:00 | arxiv:2612.29021v1 | [When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance](papers/arxiv-2612-29021v1--fbd811670d43.md)                                                       | arxiv  |
 | 2026-12-17T01:06:13+00:00 | arxiv:2612.27710v1 | [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](papers/arxiv-2612-27710v1--7124739db78f.md)                                                   | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 1033 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-03T13:35:07+00:00 | arxiv:2612.05682v1 | [Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks](papers/arxiv-2612-05682v1--cd8559a55808.md)                                            | arxiv  |
 | 2026-12-02T18:47:52+00:00 | arxiv:2612.04322v1 | [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA](papers/arxiv-2612-04322v1--aed16db0985e.md)                          | arxiv  |
 | 2026-12-02T16:34:18+00:00 | arxiv:2612.04124v1 | [AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges](papers/arxiv-2612-04124v1--8a7ec24ef15a.md)                                                                     | arxiv  |
-| 2026-12-01T07:32:34+00:00 | arxiv:2612.01182v1 | [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](papers/arxiv-2612-01182v1--d8a7409d821a.md)                                                                 | arxiv  |
 
 <!-- papers-index:end -->
 
