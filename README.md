@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1034 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1037 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                    | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-19T00:30:44+00:00 | arxiv:2612.31789v1 | [Do Learned Correctness Evaluators Improve Cross-Generator Code Selection?](papers/arxiv-2612-31789v1--2e91c4e9e327.md)                                                                  | arxiv  |
+| 2026-12-18T20:41:12+00:00 | arxiv:2612.31630v1 | [Mitigating Non-Determinism in LLM-Based Judges through Ensembling](papers/arxiv-2612-31630v1--d0f2592d8e2e.md)                                                                          | arxiv  |
+| 2026-12-18T07:39:13+00:00 | arxiv:2612.30229v1 | [The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation](papers/arxiv-2612-30229v1--e5cc218c65f3.md)                                                                     | arxiv  |
 | 2026-12-17T19:26:09+00:00 | arxiv:2612.29571v1 | [LLMs Judge You Harshly When You Speak Figuratively](papers/arxiv-2612-29571v1--e15c381336f2.md)                                                                                         | arxiv  |
 | 2026-12-17T18:34:13+00:00 | arxiv:2612.29341v1 | [To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges](papers/arxiv-2612-29341v1--bc23af871032.md)                                  | arxiv  |
 | 2026-12-17T16:03:49+00:00 | arxiv:2612.29021v1 | [When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance](papers/arxiv-2612-29021v1--fbd811670d43.md)                                                       | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 1034 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-05T02:07:36+00:00 | arxiv:2612.08485v1 | [When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures](papers/arxiv-2612-08485v1--f954d5a980e1.md)                                  | arxiv  |
 | 2026-12-04T06:55:15+00:00 | arxiv:2612.06967v1 | [EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics](papers/arxiv-2612-06967v1--4ea83c467ed8.md)                                                           | arxiv  |
 | 2026-12-03T15:45:20+00:00 | arxiv:2612.06384v1 | [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](papers/arxiv-2612-06384v1--efb685be81e6.md)                                             | arxiv  |
-| 2026-12-03T13:35:07+00:00 | arxiv:2612.05682v1 | [Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks](papers/arxiv-2612-05682v1--cd8559a55808.md)                                            | arxiv  |
-| 2026-12-02T18:47:52+00:00 | arxiv:2612.04322v1 | [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA](papers/arxiv-2612-04322v1--aed16db0985e.md)                          | arxiv  |
-| 2026-12-02T16:34:18+00:00 | arxiv:2612.04124v1 | [AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges](papers/arxiv-2612-04124v1--8a7ec24ef15a.md)                                                                     | arxiv  |
 
 <!-- papers-index:end -->
 
