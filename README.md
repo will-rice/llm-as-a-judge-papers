@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1042 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1044 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                 | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-22T19:20:53+00:00 | arxiv:2612.37843v1 | [RevLLM: Training LLMs as Judges for Web-Scale Search Relevance](papers/arxiv-2612-37843v1--4cfdfe25bd4d.md)                                                                          | arxiv  |
+| 2026-12-22T06:09:13+00:00 | arxiv:2612.36354v1 | [Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels](papers/arxiv-2612-36354v1--ed060eee8357.md)                                                             | arxiv  |
 | 2026-12-21T09:34:30+00:00 | arxiv:2612.34382v1 | [The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge](papers/arxiv-2612-34382v1--1ec10ab16b57.md)                                                             | arxiv  |
 | 2026-12-21T04:52:11+00:00 | arxiv:2612.34021v1 | [From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation](papers/arxiv-2612-34021v1--e7ac5a6e0834.md)                                                          | arxiv  |
 | 2026-12-21T02:33:17+00:00 | arxiv:2612.33864v1 | [S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed](papers/arxiv-2612-33864v1--84573868da9c.md)                                                             | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 1042 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-09T19:44:15+00:00 | arxiv:2612.15729v1 | [Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot](papers/arxiv-2612-15729v1--0b7582a130ad.md)                                                                         | arxiv  |
 | 2026-12-08T03:25:07+00:00 | arxiv:2612.12392v1 | [Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe](papers/arxiv-2612-12392v1--6036fdceb1c8.md)                                                | arxiv  |
 | 2026-12-07T17:18:31+00:00 | arxiv:2612.11523v1 | [When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols](papers/arxiv-2612-11523v1--d107ea346654.md)                                   | arxiv  |
-| 2026-12-07T12:22:23+00:00 | arxiv:2612.10937v1 | [JudgeFolio: Weighting LLM Judges Like a Portfolio with Training Priors Across Labeling Budgets](papers/arxiv-2612-10937v1--ed822671e7f2.md)                                          | arxiv  |
-| 2026-12-07T08:20:33+00:00 | arxiv:2612.10590v1 | [Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](papers/arxiv-2612-10590v1--c567207dafde.md)                | arxiv  |
 
 <!-- papers-index:end -->
 
