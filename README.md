@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1047 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1048 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                 | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-24T18:55:20+00:00 | arxiv:2612.41429v1 | [Auditing LLM-as-a-Judge Biases in Decision Models](papers/arxiv-2612-41429v1--44806fb6f384.md)                                                                                       | arxiv  |
 | 2026-12-23T19:36:08+00:00 | arxiv:2612.39883v1 | [Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems](papers/arxiv-2612-39883v1--d659fc3fd577.md)                                                                | arxiv  |
 | 2026-12-23T13:52:42+00:00 | arxiv:2612.39126v1 | [Multilingual LLM Judges Reward Agreement with the Prompt's Language](papers/arxiv-2612-39126v1--a3f1cab42bd6.md)                                                                     | arxiv  |
 | 2026-12-22T19:20:53+00:00 | arxiv:2612.37843v1 | [RevLLM: Training LLMs as Judges for Web-Scale Search Relevance](papers/arxiv-2612-37843v1--4cfdfe25bd4d.md)                                                                          | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 1047 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-11T23:40:28+00:00 | arxiv:2612.19492v1 | [Validate the Evaluator Before You Optimize: Scenario-Aware Diagnosis and Intervention for RAG-Based Software Systems](papers/arxiv-2612-19492v1--358c46c0141a.md)                    | arxiv  |
 | 2026-12-11T19:04:43+00:00 | arxiv:2612.19275v1 | [Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations](papers/arxiv-2612-19275v1--bc868d5d0d2a.md)                                                             | arxiv  |
 | 2026-12-10T16:17:08+00:00 | arxiv:2612.17026v1 | [Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation](papers/arxiv-2612-17026v1--04048e05e8c0.md) | arxiv  |
-| 2026-12-09T19:44:15+00:00 | arxiv:2612.15729v1 | [Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot](papers/arxiv-2612-15729v1--0b7582a130ad.md)                                                                         | arxiv  |
 
 <!-- papers-index:end -->
 
