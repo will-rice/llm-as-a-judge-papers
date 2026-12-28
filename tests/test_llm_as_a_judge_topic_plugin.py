@@ -30,8 +30,10 @@ GATE_PAPERS = json.loads(
             TopicDecision(True, "accepted by title"),
         ),
         (
-            "Four Ledgers, Not One Score: Responsible Communication of LLM-Judge"
-            " Calibration",
+            (
+                "Four Ledgers, Not One Score: Responsible Communication of LLM-Judge"
+                " Calibration"
+            ),
             "How to report calibration.",
             TopicDecision(True, "accepted by title"),
         ),
@@ -46,15 +48,21 @@ GATE_PAPERS = json.loads(
             TopicDecision(True, "accepted by weak signal"),
         ),
         (
-            "Branch-Solve-Merge Improves Large Language Model Evaluation and"
-            " Generation",
-            "We apply our method to LLM response evaluation and improve"
-            " human-LLM agreement.",
+            (
+                "Branch-Solve-Merge Improves Large Language Model Evaluation and"
+                " Generation"
+            ),
+            (
+                "We apply our method to LLM response evaluation and improve"
+                " human-LLM agreement."
+            ),
             TopicDecision(True, "accepted by weak signal"),
         ),
         (
-            "Evalverse: Unified and Accessible Library for Large Language Model"
-            " Evaluation",
+            (
+                "Evalverse: Unified and Accessible Library for Large Language Model"
+                " Evaluation"
+            ),
             "A library for benchmarking LLMs.",
             TopicDecision(False, "missing LLM-as-a-judge signal"),
         ),
