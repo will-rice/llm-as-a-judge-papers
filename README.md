@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1053 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1056 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                  | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-30T20:54:09+00:00 | arxiv:2612.49345v1 | [Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation](papers/arxiv-2612-49345v1--6bda9acb5316.md)                                         | arxiv  |
+| 2026-12-30T18:24:22+00:00 | arxiv:2612.49041v1 | [Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget](papers/arxiv-2612-49041v1--8118dba1a5e8.md)                                       | arxiv  |
 | 2026-12-28T22:31:15+00:00 | arxiv:2612.45628v1 | [Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges](papers/arxiv-2612-45628v1--e6c19ba6c554.md)         | arxiv  |
 | 2026-12-28T20:07:18+00:00 | arxiv:2612.45506v1 | [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](papers/arxiv-2612-45506v1--d0b72f87ee13.md)                                  | arxiv  |
 | 2026-12-28T13:54:41+00:00 | arxiv:2612.44868v1 | [Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation](papers/arxiv-2612-44868v1--fee3dab33b55.md)                                   | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 1053 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-14T20:13:17+00:00 | arxiv:2612.23275v1 | [Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling](papers/arxiv-2612-23275v1--5e47ee7013de.md) | arxiv  |
 | 2026-12-14T17:18:21+00:00 | arxiv:2612.22722v1 | [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](papers/arxiv-2612-22722v1--11ba5f027377.md)                                   | arxiv  |
 | 2026-12-14T15:47:37+00:00 | arxiv:2612.22542v1 | [Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering](papers/arxiv-2612-22542v1--b0429cea72c4.md) | arxiv  |
-| 2026-12-14T15:23:14+00:00 | arxiv:2612.22475v1 | [Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability](papers/arxiv-2612-22475v1--c1d54a2cac58.md)               | arxiv  |
-| 2026-12-14T00:26:39+00:00 | arxiv:2612.21269v1 | [Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence](papers/arxiv-2612-21269v1--4d1970382eda.md)                                     | arxiv  |
 
 <!-- papers-index:end -->
 
