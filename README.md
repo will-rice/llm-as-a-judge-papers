@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/01a1e1de-9793-73fb-b76c-f504e2a234f9
 
 # Papers
 
-The 30 most recent of 1056 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 1057 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                  | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-31T06:23:04+00:00 | arxiv:2612.49882v1 | [Estimating and Certifying an LLM Judge's Order-Averaged Winner](papers/arxiv-2612-49882v1--aa20ce28b48d.md)                                                           | arxiv  |
 | 2026-12-30T20:54:09+00:00 | arxiv:2612.49345v1 | [Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation](papers/arxiv-2612-49345v1--6bda9acb5316.md)                                         | arxiv  |
 | 2026-12-30T18:24:22+00:00 | arxiv:2612.49041v1 | [Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget](papers/arxiv-2612-49041v1--8118dba1a5e8.md)                                       | arxiv  |
 | 2026-12-28T22:31:15+00:00 | arxiv:2612.45628v1 | [Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges](papers/arxiv-2612-45628v1--e6c19ba6c554.md)         | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 1056 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-15T09:30:53+00:00 | arxiv:2612.24087v1 | [Criterion-Level LLM Judging Improves Human Alignment in Enterprise Evaluation](papers/arxiv-2612-24087v1--84639a3fa61f.md)                                            | arxiv  |
 | 2026-12-14T20:13:17+00:00 | arxiv:2612.23275v1 | [Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling](papers/arxiv-2612-23275v1--5e47ee7013de.md) | arxiv  |
 | 2026-12-14T17:18:21+00:00 | arxiv:2612.22722v1 | [LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages](papers/arxiv-2612-22722v1--11ba5f027377.md)                                   | arxiv  |
-| 2026-12-14T15:47:37+00:00 | arxiv:2612.22542v1 | [Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering](papers/arxiv-2612-22542v1--b0429cea72c4.md) | arxiv  |
 
 <!-- papers-index:end -->
 
